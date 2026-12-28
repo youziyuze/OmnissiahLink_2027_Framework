@@ -1,0 +1,24 @@
+# Keil / MDK
+Objects/
+Listings/
+build/
+*.o
+*.axf
+*.hex
+!examples/f103_cubemx/f103_cubemx.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+*.uvguix.*
+*.bak*
+examples/f103_cubemx/MDK-ARM/task01_framework/
+
+# Local test binaries
+tests/*.exe
+
+# IDE
+.vscode/
+.idea/
